@@ -1,0 +1,7 @@
+Kovács Péter;LAKOSZTALY;4;2;true
+Nagy Anna;STANDARD;2;2;false
+Szabó Gábor;LAKOSZTALY;5;3;true
+Tóth Dóra;STANDARD;3;1;true
+Horváth Bence;STANDARD;6;2;false
+Varga Eszter;LAKOSZTALY;2;4;false
+Molnár Tamás;STANDARD;1;2;true

@@ -1,8 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
-
-namespace WellnessSzalloda
+﻿namespace WellnessSzalloda
 {
     public class Foglalas
     {
@@ -38,11 +34,11 @@ namespace WellnessSzalloda
             }
             if (WellnessCsomag)
             {
-                vegoszeg += 1500 * EjszakakSzama * VendegekSzama;
+                vegoszeg += 4500 * EjszakakSzama * VendegekSzama;
             }
             if (EjszakakSzama >= 5)
             {
-                vegoszeg += ((int)(0.9*vegoszeg));
+                vegoszeg = ((int)(0.9*vegoszeg));
             }
             return vegoszeg;
         }
