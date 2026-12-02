@@ -15,7 +15,7 @@ Console.WriteLine("\nÖsszesített statisztika:");
 Console.WriteLine($"Szálloda teljes bevétele: {foglalasok.Sum(x => x.FizetendoOsszeg())} Ft");
 Console.WriteLine($"Legrövidebb tartózkodás: {foglalasok.Min(x => x.EjszakakSzama)} éjszaka, leghosszabb tartózkodás: {foglalasok.Max(x => x.EjszakakSzama)} éjszaka");
 Console.WriteLine($"Átlagos tartózkodási idő: {foglalasok.Average(x => x.EjszakakSzama):F1} éjszaka");
-Console.WriteLine($"Legtöbbet fizető vendég: Szabó Gábor (231750 Ft)");
+Console.WriteLine($"Legtöbbet fizető vendég: {foglalasok.OrderByDescending(x => x.FizetendoOsszeg()).First().VendegNev} ({foglalasok.OrderByDescending(x => x.FizetendoOsszeg()).First().FizetendoOsszeg()} Ft)");
 Console.WriteLine($"Wellness csomagos foglalások száma: {foglalasok.Where(x => x.WellnessCsomag==true).Count()} db");
 Console.WriteLine($"\nLAKOSZTALY foglalások:");
 foreach(Foglalas jelenadat in foglalasok.Where(x => x.SzobaTipus != "STANDARD"))
